@@ -22,3 +22,12 @@ La sortie doit être `v22.19.0`
 Faites `npm install`
 
 Pour lancer le projet faites `npm run dev`
+
+## Extensions VScode utiles
+
+- `ESLint`
+- `Git Graph`
+- `Git Less`
+- `JavaScript (ES6) code snippets`
+- `Prettier`
+- `Todo Tree`
