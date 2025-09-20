@@ -6,4 +6,4 @@ Des `TODO` sont un peu partout dans les sources. Faites `Ctrl + Maj + F` (ou `Cm
 
 ## Conventions
 
-Le projet est en `camelCase` voir ce [site](https://developer.mozilla.org/fr/docs/Glossary/Camel_case) pour plus d'information.
+Le projet est en `camelCase` voir ce [site](https://developer.mozilla.org/fr/docs/Glossary/Camel_case) pour plus d'informations.
