@@ -3,6 +3,6 @@ Bienvenue sur le wiki de bonanza-backend !
 ## Table des matières
 
 - [Installation](./Installation)
-- [Utilisation](./Utilisation)
+- [Developpement](./Developpement)
 - [Architecture](./Architecture)
  
