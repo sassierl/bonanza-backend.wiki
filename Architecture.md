@@ -3,17 +3,17 @@ Ce document décrit l'architecture du projet.
 ```
 bonanza-backend/
   src/
-    game/             # logique du jeu
+    game/
       Joueur.js
       Carte.js
       Jeu.js
       ...
-    api/              # ton serveur Express
+    api/
       routes/
         joueurs.js
         parties.js
       server.js
-  test/               # tests unitaires
+  test/
     jeu.test.js
     joueur.test.js
   package.json
