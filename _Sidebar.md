@@ -2,7 +2,7 @@
 
 - [Home](./Home)
 - [Installation](./Installation)
-- [DéveloppemeDént](./Developpement)
+- [Développement](./Developpement)
 - [Architecture](./Architecture)
 - [Règles du jeu](./Regles-du-jeu)
 - [Roadmap](./Roadmap)
