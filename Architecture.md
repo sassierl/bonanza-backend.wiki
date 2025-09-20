@@ -18,3 +18,5 @@ bonanza-backend/
     joueur.test.js
   package.json
 ```
+
+`game/` servira de bibliothèque pour le jeu
