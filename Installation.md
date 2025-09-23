@@ -4,7 +4,7 @@ Cette page est la porte d'entrée pour commencer à développer sur le projet. I
 
 Pour développer sur ce projet, les outils suivant sont requis:
 
-- `Node.js` (suivre l'installation sur [ce lien](https://nodejs.org/en/download))
+- `Node.js` (suivre l'installation sur [ce lien](https://nodejs.org/en/download) la version est 24.1)
 - `Git`
 
 ## Initialisation du projet
